@@ -34,3 +34,6 @@ The portfolio currently showcases six major projects including an interactive in
 ---
 
 Built with attention to detail and performance optimization.
+
+## A place to honor the copycats
+- https://georgibalabanov.vercel.app/
